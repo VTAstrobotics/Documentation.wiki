@@ -27,7 +27,7 @@ The following items are required:
 - [ ] Join the team's GitHub organization.
 - [ ] Join the team's 3 Google calendars.
 - [ ] Join the team's Discord server.
-- [ ] Fill out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/QSkLcezrNggsHA3d8).
+- [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/QSkLcezrNggsHA3d8).
 
  ***
 
@@ -83,5 +83,5 @@ If you do not fill out the roster and confirmation form you will not be able to 
 - [ ] I have joined the team's GitHub organization.
 - [ ] I have joined the team's 3 Google calendars.
 - [ ] I have joined the team's Discord server.
-- [ ] I have filled out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/QSkLcezrNggsHA3d8).
+- [ ] I have filled out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/QSkLcezrNggsHA3d8).
 
