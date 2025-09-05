@@ -49,7 +49,7 @@ You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 > Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less.
 
 ## GitHub
-Create a github account with your VT email using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+Create a github account with your VT email using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Having a personal account is also ok.
 
 ## Roster form
 Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17) to be included on the teams roster.
