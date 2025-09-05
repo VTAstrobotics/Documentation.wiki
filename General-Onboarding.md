@@ -32,9 +32,9 @@ The following items are required:
  ***
 
 ## Deadlines
-- As of 2024–2025, we are only recruiting very early in the Fall. These steps must be completed by the end of Tuesday, 9/10/24.
+- As of 2025–2026, we are only recruiting very early in the Fall. These steps must be completed by the end of Wednesday, 10/1/25.(note that Dewey will take a while to give you your new Ware Lab badge)
 - You are responsible for getting these basic items done in the time allotted. Procrastination will not work on this team, so this process is designed to make it hard for procrastinators to join (because procrastination drags the rest of the team down).
-- The forms will close at midnight on the 9/10, the team will not be accepting new members after that date even if they have partially completed the onboarding process. If you believe you have truly *extraordinary extenuating* circumstances, you can email the team email at vtastrobotics@gmail.com. Requests will be handled on a case-by-case basis.
+- The forms will close at midnight on the 10/1/25, the team will not be accepting new members after that date even if they have partially completed the onboarding process. If you believe you have truly *extenuating* circumstances, you can email the team email at vtastrobotics@gmail.com. Requests will be handled on a case-by-case basis.
 
 We are here to help you! We want you to join! Do not hesitate to ask us any questions you may have.
 
