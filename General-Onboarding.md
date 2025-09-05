@@ -41,7 +41,7 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 # Steps
 
 ## Ware Lab badge
-1. Review the steps found on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. 
+1. Review the steps found in the word document attached to the discord message that brought you here.
 2. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/QSkLcezrNggsHA3d8) later.
 
 You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
