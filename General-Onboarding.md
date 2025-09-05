@@ -58,17 +58,15 @@ Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17) to be included on the 
 
 Once you complete the below steps, upload screenshots to [this form](https://forms.gle/YRRbo5QHcVLSwhZb7).
 
-## GitHub organization
-We will send you an invitation to join the team's GitHub organization after you submit the roster form with your details. You then are responsible for joining.
+## Monday
+We will send you an invitation to join the team's Monday after you submit the roster form with your details. You then are responsible for joining. This is where all work is organized.
 
 ## Team calendars
-After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 3 calendars in 2024.
+After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 3 calendars in 2025.
 
 You will receive an email for each calendar. You are then responsible for using those emails to your calendar (you can import them automatically to Outlook calendar if you prefer) because these will contain important event/meeting information.
 
 ## Discord
-We will also send you an invite to our team's Discord server upon your completion of the roster form.
-
 This is the team's main channel of communication. Under 24-hour response time is expected.
 
 When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
