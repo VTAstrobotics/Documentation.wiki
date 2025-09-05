@@ -14,7 +14,7 @@ None
 # KiCad Overview
 KiCad is a electrical CAD software with both schematic and PCB capability. As a general rule, it is not used very often in industry, but for our purposes it is functional, bthereeing the best free electrical software out. It's main advantage is that it is effective and free, capable of doing all we need it to do (describe electrical systems and output gerber and drill files for PCB creation).
 You can also see a visual demonstration here:
-https://drive.google.com/drive/u/2/folders/12cfIS6J14FzGBSDxnJZdtPBbDrg4W0i6
+https://drive.google.com/drive/u/1/folders/13p1ONcbvosLND-8yr_YfGLWEMHZ-owsK
 
 ## Installing KiCad
 Go to the following website to download KiCad based on your operating system, and run the .exe file that it downloads to install it:
