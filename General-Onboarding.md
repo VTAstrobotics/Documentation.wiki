@@ -23,7 +23,7 @@ To be a member of the team you need to meet the following criteria:
 The following items are required:
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
-- [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
+- [ ] Fill out the roster [form](https://forms.gle/9FQXpK4fcz5mFdmg9).
 - [ ] Join the team's GitHub organization.
 - [ ] Join the team's 3 Google calendars.
 - [ ] Join the team's Discord server.
@@ -52,7 +52,7 @@ You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 Create a github account with your VT email using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Having a personal account is also ok.
 
 ## Roster form
-Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17) to be included on the teams roster.
+Fill out [this form](https://forms.gle/9FQXpK4fcz5mFdmg9) to be included on the teams roster.
 
 > If you are having trouble, please confirm that you are signed in with your VT email.
 
