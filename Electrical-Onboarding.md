@@ -7,6 +7,6 @@ https://www.kicad.org/download/
 
 For KiCAD help:
 - [[KiCad & PCB Design]]
-- https://drive.google.com/drive/u/2/folders/12cfIS6J14FzGBSDxnJZdtPBbDrg4W0i6
+- https://drive.google.com/drive/u/1/folders/13p1ONcbvosLND-8yr_YfGLWEMHZ-owsK
 
 For more thorough help, I suggest youtube or contacting the subteam lead.
