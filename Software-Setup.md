@@ -153,24 +153,15 @@ sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
 sudo chmod g+rwx "/home/$USER/.docker" -R
 ```
 
-# What is all this stuff?
-The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
-
-
-As things get more complicated though, we need [abstraction](https://www.geeksforgeeks.org/why-are-abstractions-important-in-system-design/). That is the role of ROS: to help us live at a higher level of abstraction.
-
-ROS (Robot Operating System) is just like Windows or MacOS for a robot. Like your OS, ROS is a management tool. It manages when a script ("node") runs ("spins") and facilitates inter-node communication.
-
-## Downloading Gazebo and ROS on your Virtual Machine (or host machine, if you are running Ubuntu 22.04)
+## Downloading Gazebo and ROS on your Virtual Machine 
+### (or host machine, if you are running Ubuntu 22.04)
 Gazebo is a physics simulator that allows you to create a virtual robot to program with ROS. This is an easy and cost-effective way to test or develop your software without needing to run your code on a physical robot. These software tools need to be downloaded on a system running Ubuntu to interface with ROS properly. If you are not running Ubuntu natively on your laptop, you should install these tools on the virtual machine you installed above.
 
-#ROS2 Humble Installation
+### ROS2 Humble Installation
 
 - Head to https://docs.ros.org/en/humble/Installation.html, and follow the instructions for downloading ROS by clicking "Ubuntu Linux - Jammy Jellyfish (22.04) - deb packages".
 
-# 
-
-Gazebo Installation
+###  Gazebo Installation
 - Run these commands on your Ubuntu machine:
 ```
 sudo apt update
@@ -183,7 +174,7 @@ sudo apt install gazebo11 \
 ```
 - This installs Gazebo, along with the bridge that allows for Gazebo and ROS2 to communicate.
 
-*Optional*
+### *Optional*
 There are a few extra packages that may be needed down the line for our Gazebo simulations. We recommend downloading these libraries when setting up:
 ```sudo apt install \
     ros-humble-joy \
@@ -194,6 +185,15 @@ There are a few extra packages that may be needed down the line for our Gazebo s
     ros-humble-rviz2
 ```.
 You can always opt to install these as needed.
+
+# What is all this stuff?
+The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
+
+
+As things get more complicated though, we need [abstraction](https://www.geeksforgeeks.org/why-are-abstractions-important-in-system-design/). That is the role of ROS: to help us live at a higher level of abstraction.
+
+ROS (Robot Operating System) is just like Windows or MacOS for a robot. Like your OS, ROS is a management tool. It manages when a script ("node") runs ("spins") and facilitates inter-node communication.
+
 
 ## Why Linux
 To use ROS, we need to use a Linux distribution called Ubuntu. Technically, now they have a Windows-compatible version, but it's not viable. Linux has a steep learning curve, but it is worth it. Linux is an OS like Windows or Mac designed for programmers. It makes work as a programmer much faster and easier. Once you get used to it you won't want to go back.
