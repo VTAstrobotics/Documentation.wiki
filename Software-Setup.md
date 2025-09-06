@@ -161,6 +161,40 @@ As things get more complicated though, we need [abstraction](https://www.geeksfo
 
 ROS (Robot Operating System) is just like Windows or MacOS for a robot. Like your OS, ROS is a management tool. It manages when a script ("node") runs ("spins") and facilitates inter-node communication.
 
+## Downloading Gazebo and ROS on your Virtual Machine (or host machine, if you are running Ubuntu 22.04)
+Gazebo is a physics simulator that allows you to create a virtual robot to program with ROS. This is an easy and cost-effective way to test or develop your software without needing to run your code on a physical robot. These software tools need to be downloaded on a system running Ubuntu to interface with ROS properly. If you are not running Ubuntu natively on your laptop, you should install these tools on the virtual machine you installed above.
+
+#ROS2 Humble Installation
+
+- Head to https://docs.ros.org/en/humble/Installation.html, and follow the instructions for downloading ROS by clicking "Ubuntu Linux - Jammy Jellyfish (22.04) - deb packages".
+
+# 
+
+Gazebo Installation
+- Run these commands on your Ubuntu machine:
+```
+sudo apt update
+sudo apt upgrade -y
+
+sudo apt install gazebo11 \
+                 ros-humble-gazebo-ros \
+                 ros-humble-gazebo-ros-pkgs \
+                 ros-humble-gazebo-ros-control
+```
+- This installs Gazebo, along with the bridge that allows for Gazebo and ROS2 to communicate.
+
+*Optional*
+There are a few extra packages that may be needed down the line for our Gazebo simulations. We recommend downloading these libraries when setting up:
+```sudo apt install \
+    ros-humble-joy \
+    ros-humble-teleop-twist-joy \
+    ros-humble-xacro \
+    ros-humble-joint-state-publisher \
+    ros-humble-robot-state-publisher \
+    ros-humble-rviz2
+```.
+You can always opt to install these as needed.
+
 ## Why Linux
 To use ROS, we need to use a Linux distribution called Ubuntu. Technically, now they have a Windows-compatible version, but it's not viable. Linux has a steep learning curve, but it is worth it. Linux is an OS like Windows or Mac designed for programmers. It makes work as a programmer much faster and easier. Once you get used to it you won't want to go back.
 
