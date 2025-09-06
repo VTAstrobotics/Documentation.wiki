@@ -175,8 +175,9 @@ sudo apt install gazebo11 \
 - This installs Gazebo, along with the bridge that allows for Gazebo and ROS2 to communicate.
 
 ### *Optional*
-There are a few extra packages that may be needed down the line for our Gazebo simulations. We recommend downloading these libraries when setting up:
-```sudo apt install \
+- There are a few extra packages that may be needed down the line for our Gazebo simulations. We recommend downloading these libraries when setting up:
+```
+sudo apt install \
     ros-humble-joy \
     ros-humble-teleop-twist-joy \
     ros-humble-xacro \
@@ -184,7 +185,7 @@ There are a few extra packages that may be needed down the line for our Gazebo s
     ros-humble-robot-state-publisher \
     ros-humble-rviz2
 ```
-You can always opt to install these as needed.
+- You can always opt to install these as needed.
 
 # What is all this stuff?
 The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
