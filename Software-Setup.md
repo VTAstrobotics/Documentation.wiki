@@ -25,7 +25,7 @@ You will need
 - A bit of storage space (a few GB)
   - You can purchase an external hard drive with 2 TB of space for under $50 if needed
 
-> Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice. Additionally, a Linux VM may come in handy, so those instructions remain on this page as optional.
+> Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice.
 
 # Overview
 The goal is to set you up to be able to write and run code using our software stack. It is divided into high-level programming and low-level programming. 
@@ -109,7 +109,7 @@ xhost +local:root
 ```
 
 ## How to get a working VM
-*Optional:* This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
+This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
 
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
   - Create a Broadcom account. https://support.broadcom.com/
@@ -154,7 +154,7 @@ sudo chmod g+rwx "/home/$USER/.docker" -R
 ```
 
 ## Downloading Gazebo and ROS on your Virtual Machine 
-### (or host machine, if you are running Ubuntu 22.04)
+### (Or host machine, if you are running Ubuntu 22.04)
 Gazebo is a physics simulator that allows you to create a virtual robot to program with ROS. This is an easy and cost-effective way to test or develop your software without needing to run your code on a physical robot. These software tools need to be downloaded on a system running Ubuntu to interface with ROS properly. If you are not running Ubuntu natively on your laptop, you should install these tools on the virtual machine you installed above.
 
 ### ROS2 Humble Installation
@@ -183,7 +183,7 @@ There are a few extra packages that may be needed down the line for our Gazebo s
     ros-humble-joint-state-publisher \
     ros-humble-robot-state-publisher \
     ros-humble-rviz2
-```.
+```
 You can always opt to install these as needed.
 
 # What is all this stuff?
