@@ -27,7 +27,7 @@ The following items are required:
 - [ ] Join the team's GitHub organization.
 - [ ] Join the team's 3 Google calendars.
 - [ ] Join the team's Discord server.
-- [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/QSkLcezrNggsHA3d8).
+- [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
 
  ***
 
@@ -42,7 +42,7 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 
 ## Ware Lab badge
 1. Review the steps found in the word document attached to the discord message that brought you here.
-2. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/QSkLcezrNggsHA3d8) later.
+2. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/Vjtq4afhzfCUk5Zt7) later.
 
 You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 
@@ -56,7 +56,7 @@ Fill out [this form](https://forms.gle/9FQXpK4fcz5mFdmg9) to be included on the 
 
 > If you are having trouble, please confirm that you are signed in with your VT email.
 
-Once you complete the below steps, upload screenshots to [this form](https://forms.gle/QSkLcezrNggsHA3d8).
+Once you complete the below steps, upload screenshots to [this form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
 
 ## Monday
 We will send you an invitation to join the team's Monday after you submit the roster form with your details. You then are responsible for joining. This is where all work is organized.
@@ -72,7 +72,7 @@ This is the team's main channel of communication. Under 24-hour response time is
 When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
 
 ## Confirmation form
-Once you have completed all of the above items, fill out this [form](https://forms.gle/QSkLcezrNggsHA3d8) to confirm everything was completed.
+Once you have completed all of the above items, fill out this [form](https://forms.gle/Vjtq4afhzfCUk5Zt7) to confirm everything was completed.
 
 # Conclusion
 If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after 10/1.
