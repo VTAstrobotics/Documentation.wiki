@@ -38,12 +38,25 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 
 ## How can I check if my solution is working?
 - after launching your file, open a new terminal by clicking the "+" in the right hand corner of the terminal (WHILE THE NODES YOU LAUNCHED ARE STILL RUNNING:
-<img width="2126" height="670" alt="image" src="https://github.com/user-attachments/assets/0771c0ce-0216-43e3-9b61-fc583d5f168c" />
+<img width="2126" height="670" alt="image" src="https://github.com/user-attachments/assets/c97613f1-e2bd-4210-819d-4cae00b7d97c" />
 - type `ros2 topic list`. This lists all the topics being used by the currently running nodes. You should see `/cmd_vel`, along with `/right_drive' and '/left_drive' if you implemented your solution correctly.
 - to actually see the data being published, type `ros2 topic echo <topic>` where `<topic>` is the topic name you want to follow. You can do this to check if your node is publishing data as expected.
   - Another useful command is `ros2 topic info <topic>`, which lets you see how many subscribers and publishers a node has.
 
-## 
+## My solution worked! Now what do I do?
+- Now, you should push your changes to your branch. This allows you to share your code with your team members, and in a real setting would allow your code to be merged into main so it can run on the robot.
+- First, reopen the folder locally by hitting ctrl+shift+p, and selecting "Dev Containers: Reopen Folder Locally"
+- Once this finishes, click back on the source control tab on the right. Make sure your branch is selected on the bottom instead of "main"
+- Type a commit message in the "messages" space, and click the blue "commit" button.
+- Click on the "Sync Changes" button. This pushes the code you wrote to our online repository.
+  - Check if this works by navigating to https://github.com/VTAstrobotics/VirtualRobotOnboarding/tree/main, clicking branch, and then selecting your branch. If you see the message you wrote above on the right of the screen, you pushed successfully and are done!
+
+# Resources
+- ROS2 documentation https://docs.ros.org/en/humble/Tutorials.html
+  - Specifically pub and sub tutorial: https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html
+- The software lead
+  - I will be happy to answer any of your questions, or help you out if you are stuck. Just message me on discord.
+  - I have office hours posted on the Astrobotics Google Calandar, so drop by if you need help. If you can't make the times I have posted just message me and we can set something up!
 
 
 
