@@ -19,15 +19,15 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 
 # Programming
 ## Where am I coding?
-- On the Explorer tab, click on src/subscriber/src/velocity_node.cpp. This is the main file you will be editing.
-<img width="314" height="488" alt="image" src="https://github.com/user-attachments/assets/0dca87cd-5e78-4c48-a8a1-99d0ba5ab136" />
+- On the Explorer tab, click on src/subscriber/src/motor_node.cpp. This is the main file you will be editing.
+<img width="336" height="572" alt="image" src="https://github.com/user-attachments/assets/8527e41c-4a87-4108-9993-c5e60f5afa38" />
 
 ## What exactly is going on in this repository?
 - This repository has two main nodes, one publishing velocity commands to a topic, and one subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++.
 - This is meant to replicate how a node might operate in a real robot (reading information from a topic, doing math, and publishing new data to another topic). 
 - The velocity command publisher has already been created. 
-- The code in velocity_node.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
-  - Further instructions are actually written in velocity_node.cpp.
+- The code in motor_node_cpp.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
+  - Further instructions are actually written in motor_node_cpp.cpp.
 - Here is a diagram of what is supposed to happen after you are finished coding. You are responsible for coding the motor controller node. 
 <img width="1368" height="796" alt="image" src="https://github.com/user-attachments/assets/4c312c67-9631-4724-af76-4b3862250cb8" />
   - blue denotes a ROS2 node, and green represents a topic published or subscribed to by a node.
