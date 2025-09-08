@@ -98,6 +98,7 @@
 ### [[Software]]
 - [[Software Setup]]
 - [[Software Onboarding]]
+- [[Programming Virtual "Robot"]]
 - [[Programming Test Bot]]
 - [[How To Drive It]]
 - [[Writing a Basic Teleop]]
