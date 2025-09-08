@@ -1,1 +1,1 @@
-test
+In this onboarding exersize, you are going to program a virtual robot. To get started, open up your 
