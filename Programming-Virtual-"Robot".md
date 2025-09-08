@@ -3,7 +3,7 @@
 ## Cloning Repository
 - In this onboarding exercise, you will program a virtual robot. 
 - To get started, open up VSCode, and clone the repository found at https://github.com/VTAstrobotics/VirtualRobotOnboarding/tree/main.
-- To clone a repository in VSCode, click `Clone Git Repository` when the application starts, and then paste the link above when prompted.
+- To clone a repository in VSCode, click `Clone Git Repository` when the application starts, and then paste the following linke `https://github.com/VTAstrobotics/VirtualRobotOnboarding.git`.
   - You can also clone the repository using git CLI if you prefer (`git clone <link>`). 
 <img width="502" height="454" alt="image" src="https://github.com/user-attachments/assets/2c7a97ca-5553-436e-a6de-8d075c02010b" />
 
