@@ -59,7 +59,8 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
   - I have office hours posted on the Astrobotics Google Calandar, so drop by if you need help. If you can't make the times I have posted just message me and we can set something up!
 
 
-
+# Errors
+- If you find any errors or missed steps in this tutorial, please message me (software lead) and I will fix them. If the error is something small like a typo on this page, feel free to edit it yourself.
 
 
 
