@@ -1,4 +1,5 @@
 #Setup
+
 ##Cloning Repository
 - In this onboarding exercise, you will program a virtual robot. 
 - To get started, open up VSCode, and clone the repository found at https://github.com/VTAstrobotics/VirtualRobotOnboarding/tree/main.
