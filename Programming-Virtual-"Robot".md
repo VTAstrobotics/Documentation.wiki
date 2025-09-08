@@ -12,11 +12,38 @@
 
 - On the bottom of the screen, you should see text that says "main". Click on that, and a drop down menu should appear from the top of your screen. Click "Create new branch from", and then select "main". You will be prompted to enter a name. Enter something relating to your name (e.g ryan_robot), and press enter. 
 - On the source control screen on the left, there should be a blue button titled "Publish Branch". Click this, and navigate back to the repository on a browser (https://github.com/VTAstrobotics/VirtualRobotOnboarding/tree/main). Click "branches". You should see your new branch listed! This allows you to develop code without affecting the main branch. You may have to sign in if prompted.
-- In our team, the main branch should always be the base robot code that we know works. Whenever we are adding a feature, we create a branch and name the branch after the feature we are adding. We can then take the code from the new branch and move it into main if the feature is successful. It is good practice to follow this convention. Don't push to main.
+- In our team, the main branch should always be the base robot code that we know works. Whenever we are adding a feature, we create a branch and name the branch after the feature we are adding. We can then take the code from the new branch and move it into main if the feature is successful. It is good practice to follow this convention. Don't push straight to main.
 
 ## Opening the Repository in a Docker Container
 Assuming you installed Docker and the Dev Containers extension listed in [[Software Setup]], this should be pretty easy. Press ctrl+shift+p, to bring up the command dropdown. Select "Dev Containers: Rebuild and Reopen in Container". Your container should start running (on the first run this can take a while).
-#Programming
+
+# Programming
+## Where am I coding?
+- On the Explorer tab, click on src/subscriber/src/velocity_node.cpp. This is the main file you will be editing.
+<img width="314" height="488" alt="image" src="https://github.com/user-attachments/assets/0dca87cd-5e78-4c48-a8a1-99d0ba5ab136" />
+
+## What exactly is going on in this repository?
+- This repository has two main nodes, one publishing velocity commands to a topic, and one subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++.
+- This is meant to replicate how a node might operate in a real robot (reading information from a topic, doing math, and publishing new data to another topic). 
+- The velocity command publisher has already been created. 
+- The code in velocity_node.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
+  - Further instructions are actually written in velocity_node.cpp.
+
+## I wrote a solution, how do I test it?
+- navigate to the ros2_ws folder (`cd ~/ros2_ws` in your VSCode terminal)
+- Enter `colcon build` into the terminal to build your packages. You should see text showing your build progress.
+  - if your build fails, look at the stack trace. Try to figure out why it failed. If you are stuck, contact me (Ryan)
+- If your build is successful, source the workspace (enter `source install/setup.bash`).
+- you can now use the launch file in the repository. Type `ros2 launch start_robot launch.launch.py` to launch the velocity command node and the node you wrote.
+
+## How can I check if my solution is working?
+- after launching your file, open a new terminal by clicking the "+" in the right hand corner of the terminal (WHILE THE NODES YOU LAUNCHED ARE STILL RUNNING:
+<img width="2126" height="670" alt="image" src="https://github.com/user-attachments/assets/0771c0ce-0216-43e3-9b61-fc583d5f168c" />
+- type `ros2 topic list`. This lists all the topics being used by the currently running nodes. You should see `/cmd_vel`, along with `/right_drive' and '/left_drive' if you implemented your solution correctly.
+- to actually see the data being published, type `ros2 topic echo <topic>` where `<topic>` is the topic name you want to follow. You can do this to check if your node is publishing data as expected.
+  - Another useful command is `ros2 topic info <topic>`, which lets you see how many subscribers and publishers a node has.
+
+## 
 
 
 
