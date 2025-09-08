@@ -29,9 +29,8 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 - The code in velocity_node.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
   - Further instructions are actually written in velocity_node.cpp.
 - Here is a diagram of what is supposed to happen after you are finished coding. You are responsible for coding the motor controller node. 
-<img width="1324" height="656" alt="image" src="https://github.com/user-attachments/assets/a03584ea-f2b7-4ed5-a805-6a7480419f28" />
-
-
+<img width="1368" height="796" alt="image" src="https://github.com/user-attachments/assets/4c312c67-9631-4724-af76-4b3862250cb8" />
+  - blue denotes a ROS2 node, and green represents a topic published or subscribed to by a node.
 
 ## I wrote a solution, how do I test it?
 - navigate to the ros2_ws folder (`cd ~/ros2_ws` in your VSCode terminal)
