@@ -50,7 +50,7 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
   - Type "remote development"
   - Select the Microsoft one (ID `ms-vscode-remote.vscode-remote-extensionpack`)
   - Select install
-- Clone repository in container volume
+- How to clone repository in container volume (reference as needed)
   - Open the command palette (`Ctrl + Shift + P`)
   - Type "clone repository in container volume" and select the `Dev Containers` one
   - Select the GitHub icon to search for "VTAstrobotics/" and the name of the repository, such as PHOENIX
