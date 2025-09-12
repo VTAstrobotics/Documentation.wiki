@@ -62,7 +62,7 @@ Once you complete the below steps, upload screenshots to [this form](https://for
 We will send you an invitation to join the team's Monday after you submit the roster form with your details. You then are responsible for joining. This is where all work is organized.
 
 ## Team calendars
-After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 3 calendars in 2025.
+After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 2 calendars in 2025.
 
 You will receive an email for each calendar. You are then responsible for using those emails to your calendar (you can import them automatically to Outlook calendar if you prefer) because these will contain important event/meeting information.
 
