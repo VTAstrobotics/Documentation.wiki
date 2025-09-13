@@ -90,7 +90,7 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 ### Linux USB setup
 If you have a Linux host, you don't need to do anything. The `devcontainer.json` file should start the container with the appropriate flags to share USB devices.
 
-## UIs in dev container
+## UIs in dev container (optional)
 ### Windows UI setup
 [Download VcXsrv](https://sourceforge.net/projects/vcxsrv/) or another Windows X server. Install.
 
