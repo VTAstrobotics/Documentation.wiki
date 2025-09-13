@@ -66,7 +66,7 @@ After you've cloned, you'll be in a running container. Next time though, launch 
 
 **Important:** Once you've finished, close VSCode to stop the container. Additionally, you must shut down Docker Engine through Docker Desktop (click the power button icon in the bottom-left corner) to reclaim your RAM. Otherwise, you are wasting resources and your computer will be slow!!
 
-## USB devices in dev container
+## USB devices in dev container (optional)
 ### Windows USB setup
 Windows sucks.
 
