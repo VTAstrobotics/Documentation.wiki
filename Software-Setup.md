@@ -53,7 +53,7 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
 - How to clone repository in container volume (reference as needed)
   - Open the command palette (`Ctrl + Shift + P`)
   - Type "clone repository in container volume" and select the `Dev Containers` one
-  - Select the GitHub icon to search for "VTAstrobotics/" and the name of the repository, such as PHOENIX
+  - Select the GitHub icon to search for "VTAstrobotics/" and the name of the repository, such as VirtualRobotOnboarding
   - Choose the `main` branch. You can (and should) switch branches later (in the container itself)
   - Wait.
 
