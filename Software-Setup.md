@@ -50,7 +50,7 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
   - Type "remote development"
   - Select the Microsoft one (ID `ms-vscode-remote.vscode-remote-extensionpack`)
   - Select install
-- How to clone repository in container volume (reference as needed)
+- How to clone repository in container volume (reference as needed, optional for initial setup)
   - Open the command palette (`Ctrl + Shift + P`)
   - Type "clone repository in container volume" and select the `Dev Containers` one
   - Select the GitHub icon to search for "VTAstrobotics/" and the name of the repository, such as VirtualRobotOnboarding
@@ -59,7 +59,7 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
 
 > Note: if the Docker daemon is not running, launch Docker Desktop and wait a few moments
 
-## How to run it
+## How to run it (optional)
 After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
   - Open the command palette (`Ctrl + Shift + P`)
   - Type "Attach to Running Containers" 
