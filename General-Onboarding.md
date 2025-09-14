@@ -8,7 +8,6 @@
   - [Ware Lab badge](#ware-lab-badge)
   - [GitHub](#github)
   - [Roster form](#roster-form)
-  - [GitHub organization](#github-organization)
   - [Team calendars](#team-calendars)
   - [Discord](#discord)
   - [Confirmation form](#confirmation-form)
@@ -24,7 +23,6 @@ The following items are required:
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/9FQXpK4fcz5mFdmg9).
-- [ ] Join the team's GitHub organization.
 - [ ] Join the team's 2 Google calendars.
 - [ ] Join the team's Discord server.
 - [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
@@ -80,7 +78,6 @@ If you do not fill out the roster and confirmation form you will not be able to 
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
-- [ ] I have joined the team's GitHub organization.
 - [ ] I have joined the team's 2 Google calendars.
 - [ ] I have joined the team's Discord server.
 - [ ] I have filled out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
