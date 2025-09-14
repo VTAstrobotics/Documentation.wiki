@@ -126,7 +126,7 @@ This software lets you run other operating systems on top of your current one an
   - Click the Yes button to restart the computer.
   - Choose the “Use VMware Workstation 17 for Personal Use” option.
   - Download.
-- Download the 22.04 version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
+- Download the 22.04 version of [Ubuntu Desktop](https://releases.ubuntu.com/jammy/).
   - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
 - Create a new VM using VMWare and select your operating system disk image (`.iso`)
 - Click next until you hit install
