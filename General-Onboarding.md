@@ -57,7 +57,7 @@ Fill out [this form](https://forms.gle/9FQXpK4fcz5mFdmg9) to be included on the 
 Once you complete the below steps, upload screenshots to [this form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
 
 ## Monday
-We will send you an invitation to join the team's Monday after you submit the roster form with your details. You then are responsible for joining. This is where all work is organized.
+Use the link pinned in announcements to join
 
 ## Team calendars
 After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 2 calendars in 2025.
