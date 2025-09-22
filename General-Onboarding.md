@@ -77,7 +77,7 @@ If you do not fill out the roster and confirmation form you will not be able to 
 
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
-- [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
+- [ ] I have filled out the roster [form](https://forms.gle/gbKBEaKsKewfYCV89).
 - [ ] I have joined the team's 2 Google calendars.
 - [ ] I have joined the team's Discord server.
 - [ ] I have filled out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/Vjtq4afhzfCUk5Zt7).
