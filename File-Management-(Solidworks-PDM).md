@@ -45,7 +45,7 @@ The team is using Solidworks PDM as the storage solution for our CAD files. Sold
 
 ### Deviation:
 
-You will now be prompted to log in. You will use the same log in as your regular VT login (used for Canvas, Microsoft, HokieSPA, ect.) It will be your PID (typically the first part of your email) and your regular password.
+You will now be prompted to log in. You will use the same credentials as your regular VT log in (used for Canvas, Microsoft, HokieSPA, ect.) It will be your PID (typically the first part of your email) and your regular password.
 
 You will need to change the domain from your local IP address to "HOKIES". You should then be able to continue the install process as shown on the website.
 
