@@ -25,6 +25,7 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 
 ## What exactly is going on in this repository?
 - This repository has two main nodes, one publishing velocity commands to a topic, and one subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++.
+- read the "background" section of this article to understand what a topic is: https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
 - This is meant to replicate how a node might operate in a real robot (reading information from a topic, doing math, and publishing new data to another topic). 
 - The velocity command publisher has already been created. 
 - The code in motor_node_cpp.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
