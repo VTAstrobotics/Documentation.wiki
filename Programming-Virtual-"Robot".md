@@ -33,6 +33,7 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
   - Start by replacinig the message type of your subscriber.
 - If you are confused about how to create a publisher, look in `publisher_cpp.cpp` in the `publisher` folder for a reference.
 - Read the "background" section of this article to understand what a topic is: https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
+- It is worth noting that ROS2 uses its own message types, not standard ints, doubles, etc. For example, the message type for velocities is `geometry_msgs::msg::Twist`
 - Here is a diagram of what is supposed to happen after you are finished coding. You are responsible for coding the motor controller node. 
 <img width="1368" height="796" alt="image" src="https://github.com/user-attachments/assets/4c312c67-9631-4724-af76-4b3862250cb8" />
   - blue denotes a ROS2 node, and green represents a topic published or subscribed to by a node.
