@@ -29,6 +29,9 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 - The velocity command publisher has already been created. 
 - The code in motor_node_cpp.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
   - Further instructions are actually written in motor_node_cpp.cpp.
+  - The program has a list of TODOs, which will help you write the program. Follow these TODOs in order to create a working program. 
+  - Start by replacinig the message type of your subscriber.
+- If you are confused about how to create a publisher, look in `publisher_cpp.cpp` in the `publisher` folder for a reference.
 - Here is a diagram of what is supposed to happen after you are finished coding. You are responsible for coding the motor controller node. 
 <img width="1368" height="796" alt="image" src="https://github.com/user-attachments/assets/4c312c67-9631-4724-af76-4b3862250cb8" />
   - blue denotes a ROS2 node, and green represents a topic published or subscribed to by a node.
