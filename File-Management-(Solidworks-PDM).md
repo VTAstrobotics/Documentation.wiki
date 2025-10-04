@@ -10,7 +10,7 @@
 ## <a name="pre">Pre-Requisites</a>
 1. Be an active member of the team and **have completed the roster form**.
 2. **Have the most recent release of Solidworks installed**, most recent release can be found on the [Network Software](https://onecampus.vt.edu/launch-task/all/network-software) page. Instructions on how to [install Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Installing-Solidworks).
-3. **Have the VT VPN installed** (for accessing files off campus). Instructions on installing the VPN can be found [here](https://vt4help.service-now.com/sp?id=kb_article&sysparm_article=KB0010740&sys_kb_id=830ddaf647646690b7f0f600436d431b&spa=1)
+3. **Have the VT VPN installed** (**always needed for access now**). Instructions on installing the VPN can be found [here](https://vt4help.service-now.com/sp?id=kb_article&sysparm_article=KB0010740&sys_kb_id=830ddaf647646690b7f0f600436d431b&spa=1)
 > Note: If it gets stuck on any installation process, the best place to go is the SWAT office. Located at 2080 Torgersen Hall. Additionally, Virginia Tech has other resources. You can browse the knowledge base [here](https://4help.vt.edu/sp).
 
 ***
