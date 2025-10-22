@@ -24,9 +24,11 @@ Every file should follow the following structure:
 
   `01 = Drive/Chassis`
 
-  `02 = Dig`
+  `02 = Sampler`
 
-  `03 = Dump`
+  `03 = Manipulator`
+
+  `04 = Science`
 
 - AA: Assembly number
   - This should start with the number 10, 20, 30, ..., ect.
