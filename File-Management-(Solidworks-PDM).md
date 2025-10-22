@@ -11,6 +11,9 @@
 1. Be an active member of the team and **have completed the roster form**.
 2. **Have the most recent release of Solidworks installed**, most recent release can be found on the [Network Software](https://onecampus.vt.edu/launch-task/all/network-software) page. Instructions on how to [install Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Installing-Solidworks).
 3. **Have the VT VPN installed** (**always needed for access now**). Instructions on installing the VPN can be found [here](https://vt4help.service-now.com/sp?id=kb_article&sysparm_article=KB0010740&sys_kb_id=830ddaf647646690b7f0f600436d431b&spa=1)
+
+**Important: You need to be using the VPN to set-up and access the server at all times! Even if you are on campus!**
+
 > Note: If it gets stuck on any installation process, the best place to go is the SWAT office. Located at 2080 Torgersen Hall. Additionally, Virginia Tech has other resources. You can browse the knowledge base [here](https://4help.vt.edu/sp).
 
 ***
@@ -28,14 +31,14 @@ The team is using Solidworks PDM as the storage solution for our CAD files. Sold
 - "Select your PDM Client Type"
 > SOLIDWORKS PDM CAD Editor
 - "Select your Add-ins"
-> Leave defaults
+> Make sure Solidworks Add-In is selected
 
 <img src="https://cdn.goengineer.com/solidworks-pdm-client-options-summary.jpg?format=webp" width="700">
 
 ***
 
 - "Server Name"
-> astro.ware.coe.vt.edu
+> 198.82.152.221
 - "Server Port"
 > Default (3030)
 
@@ -47,7 +50,7 @@ The team is using Solidworks PDM as the storage solution for our CAD files. Sold
 
 You will now be prompted to log in. You will use the same credentials as your regular VT log in (used for Canvas, Microsoft, HokieSPA, ect.) It will be your PID (typically the first part of your email) and your regular password.
 
-You will need to change the domain from your local IP address to "HOKIES". You should then be able to continue the install process as shown on the website.
+**Important: You will need to change the domain from your local IP address to "HOKIES". You should then be able to continue the install process as shown on the website.**
 
 ***
 
