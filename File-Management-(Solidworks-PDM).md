@@ -42,6 +42,8 @@ The team is using Solidworks PDM as the storage solution for our CAD files. Sold
 - "Server Port"
 > Default (3030)
 
+**If you are getting "Could not connect to Archive Server" please make sure you are connected to the VPN, even if you are on campus.**
+
 <img src="https://cdn.goengineer.com/create-solidworks-pdm-vault-view.png?format=webp" width="700">
 
 ***
