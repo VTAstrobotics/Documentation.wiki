@@ -39,6 +39,7 @@ The team is using Solidworks PDM as the storage solution for our CAD files. Sold
 
 - "Server Name"
 > 198.82.152.221
+> if that doesn't work, try astro.ware.coe.vt.edu
 - "Server Port"
 > Default (3030)
 
