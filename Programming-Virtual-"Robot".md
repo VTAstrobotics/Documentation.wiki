@@ -30,7 +30,7 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 - The code in motor_node_cpp.cpp (located in ./subscriber/src) is meant to subscribe to the topic published by the velocity command publisher, do some basic math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
   - Further instructions are actually written in motor_node_cpp.cpp, the file you will be editing
   - The program has a list of TODOs, which will help you write the program. Follow these TODOs in order to create a working program. 
-  - Start by replacinig the message type of your subscriber.
+  - Start by replacing the message type of your subscriber.
 - If you are confused about how to create a publisher, look in `publisher_cpp.cpp` in the `publisher` folder for a reference.
 - Read the "background" section of this article to understand what a topic is: https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
 - It is worth noting that ROS2 uses its own message types, not standard ints, doubles, etc. For example, the message type for velocities is `geometry_msgs::msg::Twist`. This seems to be the most confusing part of this tutorial, and rightfully so. This is probably one of the more confusing parts of ROS2. See if you can find a tutorial that explains ROS2 messages, but if you need help understanding, please reach out! I am happy to help clarify.
