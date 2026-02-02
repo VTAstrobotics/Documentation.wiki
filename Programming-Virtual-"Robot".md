@@ -24,9 +24,9 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 <img width="336" height="572" alt="image" src="https://github.com/user-attachments/assets/8527e41c-4a87-4108-9993-c5e60f5afa38" />
 
 ## What exactly is going on in this repository?
-- This repository has two main nodes, one publishing velocity commands to a topic, and one subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++.
+- This repository has two main nodes, one node publishing velocity commands to a topic, and one node subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++, and each  node is contained in a separate file.
 - This is meant to replicate how a node might operate in a real robot (reading information from a topic, doing math, and publishing new data to another topic). 
-- The velocity command publisher has already been created. 
+- The velocity command publisher node has already been created. 
 - The code in motor_node_cpp.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
   - Further instructions are actually written in motor_node_cpp.cpp.
   - The program has a list of TODOs, which will help you write the program. Follow these TODOs in order to create a working program. 
