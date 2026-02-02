@@ -25,15 +25,15 @@ Assuming you installed Docker and the Dev Containers extension listed in [[Softw
 
 ## What exactly is going on in this repository?
 - This repository has two main nodes, one node publishing velocity commands to a topic, and one node subscribing to that topic and distributing motor commands to left and right motors. Both nodes are written in C++, and each  node is contained in a separate file.
+- the publisher node is in the folder ./publisher/src, and the velocity node is in the folder ./subscriber/src. You will be editing the file in ./subscriber/src. Leave the code in ./publisher/src alone for now.
 - This is meant to replicate how a node might operate in a real robot (reading information from a topic, doing math, and publishing new data to another topic). 
-- The velocity command publisher node has already been created. 
-- The code in motor_node_cpp.cpp is meant to subscribe to the topic published by the velocity command publisher, do math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
-  - Further instructions are actually written in motor_node_cpp.cpp.
+- The code in motor_node_cpp.cpp (located in ./subscriber/src) is meant to subscribe to the topic published by the velocity command publisher, do some basic math, and publish new data to two new topics. If you need a review on publishers and subscribers, and their syntax, head to https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html.
+  - Further instructions are actually written in motor_node_cpp.cpp, the file you will be editing
   - The program has a list of TODOs, which will help you write the program. Follow these TODOs in order to create a working program. 
   - Start by replacinig the message type of your subscriber.
 - If you are confused about how to create a publisher, look in `publisher_cpp.cpp` in the `publisher` folder for a reference.
 - Read the "background" section of this article to understand what a topic is: https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
-- It is worth noting that ROS2 uses its own message types, not standard ints, doubles, etc. For example, the message type for velocities is `geometry_msgs::msg::Twist`
+- It is worth noting that ROS2 uses its own message types, not standard ints, doubles, etc. For example, the message type for velocities is `geometry_msgs::msg::Twist`. This seems to be the most confusing part of this tutorial, and rightfully so. This is probably one of the more confusing parts of ROS2. See if you can find a tutorial that explains ROS2 messages, but if you need help understanding, please reach out! I am happy to help clarify.
 - Here is a diagram of what is supposed to happen after you are finished coding. You are responsible for coding the motor controller node. 
 <img width="1368" height="796" alt="image" src="https://github.com/user-attachments/assets/4c312c67-9631-4724-af76-4b3862250cb8" />
   - blue denotes a ROS2 node, and green represents a topic published or subscribed to by a node.
