@@ -13,6 +13,7 @@
 3. **Have the VT VPN installed** (**always needed for access now**). Instructions on installing the VPN can be found [here](https://vt4help.service-now.com/sp?id=kb_article&sysparm_article=KB0010740&sys_kb_id=830ddaf647646690b7f0f600436d431b&spa=1)
 
 **Important: You need to be using the VPN to set-up and access the server at all times! Even if you are on campus!**
+** You must use the "VT Traffic" when logging into the VPN. Using "All Traffic" WILL NOT allow you to log in**
 
 ***
 ## <a name="intro">Introduction</a>
