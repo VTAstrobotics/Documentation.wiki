@@ -3,6 +3,6 @@
 ***
 ## Contents
 - [[Software Setup]]
-  - Complete this walkthrough first to ensure your computer has all the necessary tools for the software subteam. Focus on installing VSCode, Docker, and a Virtual Machine.
+  - Complete this walkthrough first to ensure your computer has all the necessary tools for the software subteam. Focus on installing VSCode, and Docker.
 - [[Programming Virtual "Robot"]]
   - Follow these instructions to create a working virtual robot.
