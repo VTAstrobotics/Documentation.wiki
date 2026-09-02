@@ -12,8 +12,6 @@
   - [USB devices in dev container](#usb-devices-in-dev-container)
     - [Windows USB setup](#windows-usb-setup)
     - [Linux USB setup](#linux-usb-setup)
-  - [UIs in dev container](#uis-in-dev-container)
-  - [How to get a working VM](#how-to-get-a-working-vm)
 - [What is all this stuff?](#what-is-all-this-stuff)
   - [Why Linux](#why-linux)
   - [Why containers](#why-containers)
