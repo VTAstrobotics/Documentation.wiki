@@ -90,6 +90,8 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 ### Linux USB setup
 If you have a Linux host, you don't need to do anything. The `devcontainer.json` file should start the container with the appropriate flags to share USB devices.
 
+# Extra Setup
+
 ## UIs in dev container (optional)
 ### Windows UI setup
 [Download VcXsrv](https://sourceforge.net/projects/vcxsrv/) or another Windows X server. Install.
@@ -108,58 +110,14 @@ sudo apt update && sudo apt install -y xhost
 xhost +local:root
 ```
 
-## How to get a working VM
-This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
-
-- Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
-  - Create a Broadcom account. https://support.broadcom.com/
-  - Go to the VMWare download link above and click on download workstation. And sign in to your Broadcom account. 
-  - Click on the software menu or search for VMware Cloud Foundation on the My dashboard menu on your Broadcom account.
-  - Click on VMware Workstation Pro from the right side.
-  - Click the “VMware Workstation Pro 17.0 for Personal Use (Windows)” option.
-  - Click the latest version available, for example, 17.5.2.
-  - Check the “I agree” option to make the installer downloadable.
-  - Click the Download button.
-  - Click the download file of the VMWare workstation and give it some time to download.
-  - Click the Next button. And click the Install button.
-  - Click the Finish button.
-  - Click the Yes button to restart the computer.
-  - Choose the “Use VMware Workstation 17 for Personal Use” option.
-  - Download.
-- Download the 22.04 version of [Ubuntu Desktop](https://releases.ubuntu.com/jammy/). (Desktop image)
-  - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
-- Create a new VM using VMWare and select your operating system disk image (`.iso`)
-- Click next until you hit install
-  - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
-  - If VMware is having trouble loading Ubuntu try disabling 3D graphics acceleration.
-    - Settings can be changed by unchecking the 1. Accelerate 3D graphics box in Display option in settings.
-  - NAT Adapter should be bridged and check the replicate box.
-    - In case of Wi-Fi troubles. You can change the NAT adapter settings per [this post](https://superuser.com/a/1857246) (`Edit->Virtual Network Editor`, select `Change Settings`, select `Yes`, on `VMnet0` select `Automatic Settings...` and deselect unnecessary adapters that may confuse your VM.
-
-You should now have a fully functioning virtual machine!
-
-> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's mostly just a GUI, but the CLI is plenty.
-
 > Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
 
-You then may choose to complete these steps in your VM. If you do, please follow the post-install Docker steps. That is, after you install Docker Engine (Docker Desktop has DE), run
-```bash
-sudo usermod -aG docker $USER
-```
-```bash
-sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
-```
-```bash
-sudo chmod g+rwx "/home/$USER/.docker" -R
-```
-
-## Downloading Gazebo and ROS on your Virtual Machine 
-### (Or host machine, if you are running Ubuntu 22.04)
+## Downloading Gazebo and ROS on Linux Machine (optional)
 Gazebo is a physics simulator that allows you to create a virtual robot to program with ROS. This is an easy and cost-effective way to test or develop your software without needing to run your code on a physical robot. These software tools need to be downloaded on a system running Ubuntu to interface with ROS properly. If you are not running Ubuntu natively on your laptop, you should install these tools on the virtual machine you installed above.
 
-### ROS2 Humble Installation
+### ROS2 Jazzy Installation
 
-- Head to https://docs.ros.org/en/humble/Installation.html, and follow the instructions for downloading ROS by clicking "Ubuntu Linux - Jammy Jellyfish (22.04) - deb packages".
+- Head to https://docs.ros.org/en/jazzy/Installation.html, and follow the instructions for downloading ROS by clicking "Ubuntu Linux - Noble Numbat (24.04) - deb packages".
 
 ###  Gazebo Installation
 - Run these commands on your Ubuntu machine:
@@ -167,10 +125,12 @@ Gazebo is a physics simulator that allows you to create a virtual robot to progr
 sudo apt update
 sudo apt upgrade -y
 
+## TODO update this section
+
 sudo apt install gazebo11 \
-                 ros-humble-gazebo-ros \
-                 ros-humble-gazebo-ros-pkgs \
-                 ros-humble-gazebo-ros-control
+                 ros-jazzy-gazebo-ros \
+                 ros-jazzy-gazebo-ros-pkgs \
+                 ros-jazzy-gazebo-ros-control
 ```
 - This installs Gazebo, along with the bridge that allows for Gazebo and ROS2 to communicate.
 
@@ -178,12 +138,12 @@ sudo apt install gazebo11 \
 - There are a few extra packages that may be needed down the line for our Gazebo simulations. We recommend downloading these libraries when setting up:
 ```
 sudo apt install \
-    ros-humble-joy \
-    ros-humble-teleop-twist-joy \
-    ros-humble-xacro \
-    ros-humble-joint-state-publisher \
-    ros-humble-robot-state-publisher \
-    ros-humble-rviz2
+    ros-jazzy-joy \
+    ros-jazzy-teleop-twist-joy \
+    ros-jazzy-xacro \
+    ros-jazzy-joint-state-publisher \
+    ros-jazzy-robot-state-publisher \
+    ros-jazzy-rviz2
 ```
 - You can always opt to install these as needed.
 
