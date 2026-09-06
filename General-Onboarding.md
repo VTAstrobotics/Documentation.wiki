@@ -22,7 +22,7 @@ To be a member of the team you need to meet the following criteria:
 The following items are required:
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
-- [ ] Fill out the roster [form](https://forms.gle/9FQXpK4fcz5mFdmg9).
+- [ ] Fill out the roster [form](https://forms.gle/kSy2osvcjtXeavyw8).
 - [ ] Join the team's 2 Google calendars.
 - [ ] Join the team's Discord server.
 - [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
@@ -47,7 +47,7 @@ You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 > Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less. Also the team lead email is currently Cameronw23@vt.edu
 
 ## Roster form
-Fill out [this form](https://forms.gle/9FQXpK4fcz5mFdmg9) to be included on the teams roster.
+Fill out [this form](https://forms.gle/kSy2osvcjtXeavyw8) to be included on the teams roster.
 
 > If you are having trouble, please confirm that you are signed in with your VT email.
 
