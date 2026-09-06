@@ -70,12 +70,12 @@ When you join, please change your server nickname (this is only your name on our
 Once you have completed all of the above items, fill out this [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7) to confirm everything was completed.
 
 # Conclusion
-If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after 10/1.
+If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after the posted date in the discord.
 
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/gbKBEaKsKewfYCV89).
 - [ ] I have joined the team's 2 Google calendars.
 - [ ] I have joined the team's Discord server.
-- [ ] I have filled out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
+- [ ] I have filled out the confirmation of WL badge, Gcal, Discord [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
 
