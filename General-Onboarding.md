@@ -30,7 +30,7 @@ The following items are required:
  ***
 
 ## Deadlines
-- As of 2026–2027, we are only recruiting very early in the Fall. These steps must be completed by the end of Wednesday, 10/1/25.(note that Dewey will take a while to give you your new Ware Lab badge)
+- As of 2026–2027, we are only recruiting very early in the Fall. These steps must be completed by the end of The posted date.(note that Dewey will take a while to give you your new Ware Lab badge)
 - You are responsible for getting these basic items done in the time allotted. Procrastination will not work on this team, so this process is designed to make it hard for procrastinators to join (because procrastination drags the rest of the team down).
 - The forms will close at midnight on the date in teh discord, the team will not be accepting new members after that date even if they have partially completed the onboarding process. If you believe you have truly *extenuating* circumstances, you can email the team email at vtastrobotics@gmail.com. Requests will be handled on a case-by-case basis.
 
@@ -44,7 +44,7 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 
 You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 
-> Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less. Also the team lead email is currently Cameronw23@vt.edu
+> Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less. Also the team lead email is attached to the Discord Message.
 
 ## Roster form
 Fill out [this form](https://forms.gle/kSy2osvcjtXeavyw8) to be included on the teams roster.
