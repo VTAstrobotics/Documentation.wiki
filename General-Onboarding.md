@@ -25,7 +25,7 @@ The following items are required:
 - [ ] Fill out the roster [form](https://forms.gle/kSy2osvcjtXeavyw8).
 - [ ] Join the team's 2 Google calendars.
 - [ ] Join the team's Discord server.
-- [ ] Fill out the confirmation of WL badge, Monday, Gcal, Discord [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
+- [ ] Fill out the confirmation of WL badge, Gcal, Discord [form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
 
  ***
 
@@ -52,9 +52,6 @@ Fill out [this form](https://forms.gle/kSy2osvcjtXeavyw8) to be included on the 
 > If you are having trouble, please confirm that you are signed in with your VT email.
 
 Once you complete the below steps, upload screenshots to [this form](https://forms.gle/8XJ8HJ4w2F8FmF7y7).
-
-## Monday
-Use the link pinned in announcements to join
 
 ## Team calendars
 After completing the roster form, we will send your personal Gmail Astrobotics calendars. There are 2 calendars in 2026.
