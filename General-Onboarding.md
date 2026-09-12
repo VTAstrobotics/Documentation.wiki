@@ -6,7 +6,6 @@
   - [Deadlines](#deadlines)
 - [Steps](#steps)
   - [Ware Lab badge](#ware-lab-badge)
-  - [GitHub](#github)
   - [Roster form](#roster-form)
   - [Team calendars](#team-calendars)
   - [Discord](#discord)
@@ -21,7 +20,6 @@ To be a member of the team you need to meet the following criteria:
 
 The following items are required:
 - [ ] Get your Ware Lab badge and place it in the bay.
-- [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/kSy2osvcjtXeavyw8).
 - [ ] Join the team's 2 Google calendars.
 - [ ] Join the team's Discord server.
@@ -70,7 +68,6 @@ Once you have completed all of the above items, fill out this [form](https://for
 If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after the posted date in the discord.
 
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
-- [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/gbKBEaKsKewfYCV89).
 - [ ] I have joined the team's 2 Google calendars.
 - [ ] I have joined the team's Discord server.
