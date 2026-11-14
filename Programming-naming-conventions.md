@@ -10,7 +10,7 @@
 
 # Prerequisites
 To understand the content on this page, you should know how to
-- make git branches
+- Make Git Branches
 - Read
 
 # GIT
@@ -29,16 +29,16 @@ name it something like
 
 `demo_code_for_stem_day `
 
-When fixing a bug already committed you should create a `bug/` branch
+When fixing a bug already committed you should create a `bug/` branch. These branches should be small and to address individual issues found in the main branch.
 
 `bug/current_over_10M`
 
 `bug/only_goes_forward`
 
-# Notes: 
-use _ for spaces
+# Notes for file and branch naming: 
+use _ for spaces 
 
-use all lowercase
+use all lowercase letters
 
 if you need to put a date use
 
